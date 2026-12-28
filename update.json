@@ -1,0 +1,19 @@
+{
+  "code": 2,
+  "name": "3.3.0",
+  "url": "https://example.com/apna-panel.apk",
+  "size": "24.6 MB",
+  "features": [
+    { "icon": "⚡", "title": "Ultra Fast Performance", "desc": "App is now faster and smoother than ever! ⚡" },
+    { "icon": "🎨", "title": "New Modern UI", "desc": "Completely redesigned UI for a better experience 🎨" },
+    { "icon": "🛡️", "title": "New updates", "desc": "New Antiban🚫 File Uploaded" },
+    { "icon": "⚙️", "title": "More Customization", "desc": "Added New Features 🛠️" }
+  ],
+  "fixes": [
+    "Fixed crash on app startup",
+    "Resolved lag issues on low-end devices",
+    "Fixed button not working in some screens",
+    "Improved overall stability and performance 💪"
+  ],
+  "more": "General improvements and optimizations for a better experience 🚀"
+}
